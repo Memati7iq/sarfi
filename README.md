@@ -318,20 +318,19 @@
   <img src="main/readme-neon-structure.svg" alt="هيكل المشروع | PROJECT STRUCTURE" width="500" />
 </h3>
 
-<pre dir="ltr" align="left"><code>SARFI/
-├── index.html                   # ⁧واجهة التطبيق ومنطقه⁩
-├── manifest.webmanifest         # ⁧إعدادات تثبيت الهاتف⁩
-├── manifest-desktop.webmanifest # ⁧إعدادات تثبيت الكمبيوتر⁩
-├── sw.js                        # Service Worker
-├── telegram-auth-config.js      # ⁧إعداد تكامل Telegram⁩
-├── icons/
-│   ├── Android/
-│   ├── iOS/
-│   ├── Desktop/
-│   └── Website/
-├── logos/                       # ⁧شعارات الثيمات⁩
-├── main/                        # ⁧صور وفواصل وأصول تصميم README⁩
-└── ...                          # ⁧أيقونات PNG وSVG وملفات مساعدة⁩</code></pre>
+<p dir="rtl" align="right">توضح الهيكلة التالية ملفات النسخة التجريبية المستقلة المنشورة في المستودع العام، إلى جانب أصول العرض والتوثيق. لا يتضمن المستودع العام ملفات الشيفرة المصدرية الخاصة بالموقع الرسمي.</p>
+
+<pre dir="ltr" align="left"><code>sarfi/
+├── index.html
+├── styles.css
+├── app.js
+├── README.md
+├── main/
+│   ├── demo-icon.svg
+│   ├── demo-official.svg
+│   ├── demo-preview.png
+│   └── ... (README assets)
+└── logos/ (README images)</code></pre>
 
 <h3 align="center">
   <img src="main/readme-neon-deployment.svg" alt="التشغيل والنشر | RUN &amp; DEPLOY" width="500" />
