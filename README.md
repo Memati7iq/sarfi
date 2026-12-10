@@ -1,2 +1,414 @@
-# sarfi
-💎 SARFI | صرفي — A premium personal finance management platform featuring smart financial dashboards, multi-wallet management, income &amp; expense tracking, debt management, advanced reports, cloud synchronization, 12 premium themes, 5 languages, and cross-platform PWA support. Designed &amp; Developed by Abo Hassan (Mujtaba Al-Kabbi) 🇮🇶
+<div align="center">
+
+<a href="https://sarfi-app.abohassan-memati.workers.dev/">
+  <img src="logos/sarfi-logo-signature.png" alt="SARFI" width="220" />
+</a>
+
+<h3 align="center">
+  <img src="main/readme-neon-tagline.svg" alt="أموالك بوضوح، وقراراتك بثقة | YOUR MONEY. YOUR GOALS. YOUR WAY." width="500" />
+</h3>
+
+<p dir="rtl" align="center">تطبيق ويب لإدارة الأموال الشخصية والمحافظ والمصروفات، بهوية عراقية عصرية وتجربة استخدام تجمع بين البساطة والأناقة.</p>
+
+<p dir="ltr" align="center"><strong><span dir="ltr">Your money</span>. <span dir="ltr">Your goals</span>. <span dir="ltr">Your way</span>.</strong></p>
+
+<a href="https://sarfi-app.abohassan-memati.workers.dev/">
+  <img src="main/readme-open.svg" width="440" alt="افتح موقع صرفي | Open SARFI" />
+</a>
+
+<p><img src="main/readme-highlights.svg" width="660" alt="V51 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
+
+<p><img src="main/readme-tech.svg" width="660" alt="HTML5 · CSS3 · JavaScript · Firebase" /></p>
+
+<p dir="rtl" align="center"><a href="#features">المميزات</a> · <a href="#design">التصميم</a> · <a href="#install">التثبيت</a> · <a href="#technology">التقنيات</a> · <a href="#privacy">الخصوصية</a> · <a href="#developer">المطوّر</a></p>
+
+</div>
+
+<div align="center"><img src="main/readme-neon-divider.svg" width="600" alt="" /></div>
+
+<div align="center">
+
+<img src="main/main.png" alt="SARFI visual divider" width="300" />
+
+</div>
+
+<h2 align="center">
+  <img src="main/readme-neon-about.svg" alt="عن صرفي | ABOUT SARFI" width="600" />
+</h2>
+
+<p dir="rtl" align="right"><strong>صرفي <span dir="ltr">(SARFI)</span></strong> هو مساحة رقمية لتنظيم حياتك المالية اليومية. يجمع دخلك ومصروفاتك ومحافظك وديونك وتقاريرك في واجهة واحدة، ليمنحك صورة أوضح عن أموالك ويساعدك على متابعة أهدافك.</p>
+
+<p dir="rtl" align="right">صُمم مع اهتمام خاص بالمستخدم العراقي، من دعم الدينار العراقي والواجهة العربية إلى إمكانية تسجيل المبالغ بالصوت باللغة العربية العراقية على المتصفحات الداعمة. كما يدعم لغات وعملات متعددة، ويعمل على الهاتف والكمبيوتر كتطبيق ويب تقدمي <span dir="ltr">(PWA)</span>.</p>
+
+<p dir="rtl" align="right"><strong>صرفي أداة للتنظيم والمتابعة المالية الشخصية، وليس مصرفاً أو خدمة لتنفيذ المدفوعات أو التحويلات البنكية.</strong></p>
+
+<p dir="rtl" align="right"><strong>ملاحظة:</strong> هذا المستودع العام يعرض معلومات الموقع الرسمي؛ الملفات المنشورة فيه نسخة استعراضية مستقلة ومحدودة، وليست الشيفرة الكاملة للموقع الرسمي.</p>
+
+<a id="features"></a>
+<h2 align="center">
+  <img src="main/readme-neon-features.svg" alt="المميزات الرئيسية | PREMIUM FEATURES" width="600" />
+</h2>
+
+<table dir="rtl">
+  <thead>
+  <tr>
+    <th dir="rtl" align="right">الميزة</th>
+    <th dir="rtl" align="right">التفاصيل</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td dir="rtl" align="right">🏠 لوحة التحكم</td>
+    <td dir="rtl" align="right">إجمالي الأرصدة، دخل ومصروفات الشهر، صافي الشهر، ملخص الديون وآخر الحركات.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">💰 المحافظ والحسابات</td>
+    <td dir="rtl" align="right">إدارة عدة محافظ وحسابات ومتابعة رصيد كل منها.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">💳 الحركات المالية</td>
+    <td dir="rtl" align="right">تسجيل الدخل والمصروفات والتحويلات بين المحافظ، مع التصنيفات والتصفية والترتيب.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">🤝 الديون والتسديدات</td>
+    <td dir="rtl" align="right">متابعة الديون المستحقة لك وعليك وتسجيل دفعات التسديد.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">📊 التقارير والتحليلات</td>
+    <td dir="rtl" align="right">ملخصات مالية، مقارنة الدخل والمصروفات لآخر ستة أشهر، وأكثر التصنيفات صرفاً.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">📄 التقارير المطبوعة</td>
+    <td dir="rtl" align="right">إعداد تقارير قابلة للطباعة أو الحفظ بصيغة <span dir="ltr">PDF</span> من المتصفح.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">🔁 العمليات المتكررة</td>
+    <td dir="rtl" align="right">تنظيم الالتزامات المتكررة والتذكير بها دون تنفيذ مالي تلقائي.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">🎯 الملاحظات والأهداف</td>
+    <td dir="rtl" align="right">تسجيل الأمنيات والخطط ومتابعة حالتها من التخطيط إلى الإنجاز.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">🎙️ الإدخال الصوتي</td>
+    <td dir="rtl" align="right">تسجيل المبالغ باستخدام التعرف الصوتي عند توفر دعم المتصفح.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">🌍 العملات</td>
+    <td dir="rtl" align="right">دعم الدينار العراقي وعملات دولية متعددة مع اختيار عملة العرض الرئيسية.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">☁️ الحساب والمزامنة</td>
+    <td dir="rtl" align="right">حفظ البيانات ومزامنتها عبر الحساب باستخدام <span dir="ltr">Firebase</span> عند توفر الاتصال والإعدادات المطلوبة.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">💾 النسخ الاحتياطي</td>
+    <td dir="rtl" align="right">تصدير واستيراد البيانات بصيغة <span dir="ltr">JSON</span> وتصدير الحركات بصيغة <span dir="ltr">CSV</span>.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">👁️ إخفاء الرصيد</td>
+    <td dir="rtl" align="right">إخفاء الأرقام المالية من الشاشة الرئيسية عند الحاجة.</td>
+  </tr>
+  </tbody>
+</table>
+
+<div align="center">
+
+<img src="main/main2.png" alt="SARFI visual divider" width="300" />
+
+</div>
+
+<a id="design"></a>
+<h2 align="center">
+  <img src="main/readme-neon-design.svg" alt="تجربة استخدام بهوية خاصة | DESIGN &amp; THEMES" width="600" />
+</h2>
+
+<p dir="rtl" align="right">تصميم متجاوب يتكيف مع حجم الشاشة، مع واجهة عربية من اليمين إلى اليسار، وحركات انتقالية وتأثيرات زجاجية وتدرجات لونية وشعارات تتغير حسب الثيم.</p>
+
+<ul dir="rtl">
+  <li dir="rtl" align="right">الوضع المشرق والمظلم.</li>
+  <li dir="rtl" align="right">ثلاثة أنماط للمظهر: شفاف، ضبابي ومصمت.</li>
+  <li dir="rtl" align="right">13 ثيماً لونياً للاختيار بينها، ومنها ثيم <span dir="ltr">SARFI Demo Gold</span> بالنيلي والذهبي.</li>
+</ul>
+
+<div align="center">
+
+<img src="logos/sarfi-logo-signature.png" width="65" alt="Signature" />
+<img src="logos/sarfi-logo-demo.png" width="65" alt="SARFI Demo Gold" />
+<img src="logos/sarfi-logo-neon.png" width="65" alt="Neon" />
+<img src="logos/sarfi-logo-amber.png" width="65" alt="Amber" />
+<img src="logos/sarfi-logo-sunset.png" width="65" alt="Sunset" />
+<img src="logos/sarfi-logo-titanium.png" width="65" alt="Titanium" />
+<img src="logos/sarfi-logo-turquoise.png" width="65" alt="Turquoise" />
+
+</div>
+
+<table dir="rtl">
+  <thead><tr><th dir="rtl" align="right">الثيم</th><th dir="rtl" align="right">الثيم</th></tr></thead>
+  <tbody>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">SARFI Signature</span></td>
+    <td dir="rtl" align="right"><span dir="ltr">SARFI Demo Gold</span></td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Red</span></td>
+    <td dir="rtl" align="right"><span dir="ltr">Blue</span></td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Green</span></td>
+    <td dir="rtl" align="right"><span dir="ltr">Purple</span></td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Neon Purple &amp; Pink</span></td>
+    <td dir="rtl" align="right"><span dir="ltr">Amber Gold</span></td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Sunset</span></td>
+    <td dir="rtl" align="right"><span dir="ltr">Titanium</span></td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Turquoise</span></td>
+    <td dir="rtl" align="right"><span dir="ltr">Electric Lime</span></td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Diamond</span></td>
+    <td dir="rtl" align="right"><span dir="ltr">—</span></td>
+  </tr>
+  </tbody>
+</table>
+
+<h2 align="center">
+  <img src="main/readme-neon-languages.svg" alt="اللغات المدعومة | LANGUAGES" width="600" />
+</h2>
+
+<table dir="rtl">
+  <thead>
+  <tr>
+    <th dir="rtl" align="right">اللغة</th>
+    <th dir="rtl" align="right"><span dir="ltr">Language</span></th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td dir="rtl" align="right">🇮🇶 العربية</td>
+    <td dir="rtl" align="right"><span dir="ltr">Arabic</span></td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">🇬🇧 الإنجليزية</td>
+    <td dir="rtl" align="right"><span dir="ltr">English</span></td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">🇹🇷 التركية</td>
+    <td dir="rtl" align="right"><span dir="ltr">Türkçe</span></td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">🇮🇷 الفارسية</td>
+    <td dir="rtl" align="right">فارسی</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">الكردية</td>
+    <td dir="rtl" align="right">کوردی</td>
+  </tr>
+  </tbody>
+</table>
+
+<a id="install"></a>
+<h2 align="center">
+  <img src="main/readme-neon-install.svg" alt="تثبيت التطبيق | INSTALL &amp; PLATFORMS" width="600" />
+</h2>
+
+<div align="center">
+
+<img src="main/readme-platforms.svg" width="660" alt="Android · iOS · iPadOS · Windows · Web" />
+
+</div>
+
+<p dir="rtl" align="right">صرفي تطبيق <strong><span dir="ltr">Progressive Web App (PWA)</span></strong>؛ يمكن إضافته إلى الشاشة الرئيسية أو تثبيته من المتصفحات الداعمة، دون الحاجة إلى متجر تطبيقات.</p>
+
+<table dir="rtl">
+  <thead>
+  <tr>
+    <th dir="rtl" align="right">المنصة</th>
+    <th dir="rtl" align="right">طريقة التثبيت</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Android</span></td>
+    <td dir="rtl" align="right">افتح الموقع في <span dir="ltr">Chrome</span>، ثم اختر تثبيت التطبيق أو إضافته إلى الشاشة الرئيسية.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">iPhone / iPad</span></td>
+    <td dir="rtl" align="right">افتح الموقع في <span dir="ltr">Safari</span>، ثم المشاركة ← إضافة إلى الشاشة الرئيسية.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Windows</span></td>
+    <td dir="rtl" align="right">افتح الموقع في <span dir="ltr">Edge</span> أو <span dir="ltr">Chrome</span>، ثم اختر تثبيت الموقع كتطبيق من قائمة المتصفح.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right">الكمبيوتر والمتصفحات الأخرى</td>
+    <td dir="rtl" align="right">استخدم الموقع مباشرة؛ التثبيت يعتمد على دعم المتصفح والنظام.</td>
+  </tr>
+  </tbody>
+</table>
+
+<p dir="rtl" align="right">تتضمن حزمة المشروع أيقونات مستقلة للهواتف، وأيقونات مستديرة للكمبيوتر، وأيقونة متصفح شفافة. وقد يختلف شكل الاختصار أو وقت تحديثه بحسب المتصفح والنظام.</p>
+
+<h2 align="center">
+  <img src="main/readme-neon-offline.svg" alt="العمل دون إنترنت | OFFLINE EXPERIENCE" width="600" />
+</h2>
+
+<p dir="rtl" align="right">يستخدم صرفي <span dir="ltr">Service Worker</span> والتخزين المحلي لتوفير واجهة التطبيق وبياناته المحلية بعد التحميل والتخزين الأولي الناجح. تحتاج المصادقة والمزامنة السحابية وبعض الخدمات الخارجية إلى الإنترنت، وقد لا تتوفر جميع الوظائف عند انقطاع الاتصال.</p>
+
+<div align="center">
+
+<img src="main/main3.png" alt="SARFI visual divider" width="300" />
+
+</div>
+
+<a id="technology"></a>
+<h2 align="center">
+  <img src="main/readme-neon-technology.svg" alt="التقنيات المستخدمة | TECHNOLOGY" width="600" />
+</h2>
+
+<table dir="rtl">
+  <thead>
+  <tr>
+    <th dir="rtl" align="right">التقنية</th>
+    <th dir="rtl" align="right">الاستخدام</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">HTML5 / CSS3</span></td>
+    <td dir="rtl" align="right">الواجهة والتصميم المتجاوب والثيمات.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">JavaScript</span></td>
+    <td dir="rtl" align="right">منطق التطبيق وإدارة البيانات والتفاعلات.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Firebase Authentication</span></td>
+    <td dir="rtl" align="right">تسجيل الدخول وإدارة الحسابات.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Cloud Firestore</span></td>
+    <td dir="rtl" align="right">تخزين البيانات ومزامنتها سحابياً.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Local Storage</span></td>
+    <td dir="rtl" align="right">حفظ البيانات والإعدادات محلياً.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Service Worker / Cache API</span></td>
+    <td dir="rtl" align="right">التخزين المؤقت ودعم الاستخدام دون إنترنت.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Web App Manifest</span></td>
+    <td dir="rtl" align="right">إعدادات تثبيت <span dir="ltr">PWA</span> والأيقونات.</td>
+  </tr>
+  <tr>
+    <td dir="rtl" align="right"><span dir="ltr">Web Speech API</span></td>
+    <td dir="rtl" align="right">الإدخال الصوتي على المتصفحات الداعمة.</td>
+  </tr>
+  </tbody>
+</table>
+
+<h3 align="center">
+  <img src="main/readme-neon-structure.svg" alt="هيكل المشروع | PROJECT STRUCTURE" width="500" />
+</h3>
+
+<pre dir="ltr" align="left"><code>SARFI/
+├── index.html                   # ⁧واجهة التطبيق ومنطقه⁩
+├── manifest.webmanifest         # ⁧إعدادات تثبيت الهاتف⁩
+├── manifest-desktop.webmanifest # ⁧إعدادات تثبيت الكمبيوتر⁩
+├── sw.js                        # Service Worker
+├── telegram-auth-config.js      # ⁧إعداد تكامل Telegram⁩
+├── icons/
+│   ├── Android/
+│   ├── iOS/
+│   ├── Desktop/
+│   └── Website/
+├── logos/                       # ⁧شعارات الثيمات⁩
+├── main/                        # ⁧صور وفواصل وأصول تصميم README⁩
+└── ...                          # ⁧أيقونات PNG وSVG وملفات مساعدة⁩</code></pre>
+
+<h3 align="center">
+  <img src="main/readme-neon-deployment.svg" alt="التشغيل والنشر | RUN &amp; DEPLOY" width="500" />
+</h3>
+
+<p dir="rtl" align="right">يمكن استضافة واجهة صرفي على استضافة ملفات ثابتة تدعم <span dir="ltr">HTTPS</span>، مثل <span dir="ltr">GitHub Pages</span>. للتجربة محلياً شغّل الأمر التالي داخل مجلد المشروع (يتطلب <span dir="ltr">Python</span>):</p>
+
+```bash
+python -m http.server 8080
+```
+
+<p dir="rtl" align="right">ثم افتح <code dir="ltr">http://localhost:8080</code> في متصفحك. لا يتطلب تشغيل الواجهة عملية بناء أو تثبيت حزم <span dir="ltr">npm</span>. تحتاج المصادقة والمزامنة إلى مشروع <span dir="ltr">Firebase</span> مُعدّ بصورة صحيحة، ونطاق مصرح به وقواعد وصول مناسبة. ويتطلب تكامل <span dir="ltr">Telegram</span> إعداد الخدمة الخلفية الخاصة به؛ لا تكفي استضافة الواجهة وحدها لتشغيله. لا تنشر رموز البوت أو مفاتيح الخدمات الخلفية الخاصة في المستودع.</p>
+
+<a id="privacy"></a>
+<h2 align="center">
+  <img src="main/readme-neon-privacy.svg" alt="الحسابات والخصوصية | ACCOUNTS &amp; PRIVACY" width="600" />
+</h2>
+
+<p dir="rtl" align="right">يوفر صرفي خيارات تسجيل الدخول عبر <span dir="ltr">Google</span> والبريد الإلكتروني، وتكامل <span dir="ltr">Telegram</span> عند إعداد خدمته، بالإضافة إلى تجربة حساب الضيف. يتيح أيضاً ربط حساب الضيف بحساب دائم واستعادة كلمة المرور وتخصيص الملف الشخصي.</p>
+
+<ul dir="rtl">
+  <li dir="rtl" align="right">قد يفقد الضيف الوصول إلى بياناته عند حذف بيانات المتصفح أو تبديل الجهاز أو تسجيل الخروج. يظهر في التطبيق تنبيه بأن حساب الضيف قد يُحذف بعد 30 يوماً.</li>
+  <li dir="rtl" align="right">يوصى بالاحتفاظ بنسخة احتياطية من البيانات، خاصة قبل تغيير الجهاز أو حذف بيانات المتصفح.</li>
+  <li dir="rtl" align="right">ملفات <span dir="ltr">JSON</span> و<span dir="ltr">CSV</span> قد تحتوي معلومات مالية شخصية؛ احتفظ بها في مكان آمن ولا تنشرها على <span dir="ltr">GitHub</span>.</li>
+  <li dir="rtl" align="right">يعتمد فصل بيانات الحسابات السحابية وحمايتها على المصادقة وقواعد وصول <span dir="ltr">Firebase</span> وإعدادات النشر الصحيحة.</li>
+</ul>
+
+<h2 align="center">
+  <img src="main/readme-neon-release.svg" alt="الإصدار الحالي | CURRENT RELEASE" width="600" />
+</h2>
+
+<p dir="rtl" align="right"><strong><span dir="ltr">V51</span> — 10 ديسمبر 2026</strong></p>
+
+<p dir="rtl" align="right">يحدّث هذا الإصدار ثيم <span dir="ltr">SARFI Demo Gold</span> (الثيم الثاني بعد الثيم الأساسي) بهوية نيليّة وذهبية دون اللون الوردي، في الوضعين الداكن والمشرق. يشمل التحديث الشعار الجديد، وتنسيق معاينة التقارير والطباعة والحفظ بصيغة <span dir="ltr">PDF</span> بمقاس <span dir="ltr">A4</span>، وتحديث التخزين المؤقت. تبقى الثيمات الـ12 الأخرى وأيقونات التثبيت والوظائف المالية كما هي.</p>
+
+<h2 align="center">
+  <img src="main/readme-neon-support.svg" alt="الدعم والتطوير | SUPPORT &amp; DEVELOPMENT" width="600" />
+</h2>
+
+<p dir="rtl" align="right">لإرسال اقتراح أو الإبلاغ عن مشكلة، يمكنك استخدام قسم <strong><span dir="ltr">Issues</span></strong> في المستودع عند تفعيله، أو التواصل عبر قسم «من نحن» داخل التطبيق. يُرجى عدم إرفاق بيانات مالية أو معلومات حساب خاصة عند الإبلاغ عن المشكلات.</p>
+
+<div align="center">
+
+<img src="main/main4.png" alt="SARFI visual divider" width="300" />
+
+</div>
+
+<a id="developer"></a>
+<h2 align="center">
+  <img src="main/readme-neon-developer.svg" alt="المطوّر والحقوق | DEVELOPER &amp; RIGHTS" width="600" />
+</h2>
+
+<div align="center">
+
+<a href="https://heylink.me/Memati7iq">
+  <img src="main/readme-developer.svg" width="510" alt="Designed and developed by Abo Hassan | جميع حساباتي" />
+</a>
+
+
+
+<p dir="rtl" align="center"><strong>تصميم وتطوير: أبو حسن مجتبى الكعبي <span dir="ltr">(Abo Hassan)</span></strong></p>
+
+
+</div>
+
+<p dir="rtl" align="right">جميع الحقوق محفوظة لصاحب المشروع. لا يُعد نشر الشيفرة على <span dir="ltr">GitHub</span> ترخيصاً مفتوح المصدر بحد ذاته؛ يخضع استخدامها وإعادة توزيعها للترخيص أو الإذن الذي يحدده صاحب المشروع.</p>
+
+<div align="center"><img src="main/readme-neon-divider.svg" width="600" alt="" /></div>
+
+<div align="center">
+
+<img src="logos/sarfi-logo-signature.png" width="90" alt="SARFI" />
+
+<p dir="ltr" align="center"><strong><span dir="ltr">SARFI</span> — <span dir="ltr">Manage your money</span>. <span dir="ltr">Shape your future</span>.</strong></p>
+
+<p dir="rtl" align="center">صُمم ليجعل إدارة أموالك جزءاً أسهل من يومك.</p>
+
+<p dir="ltr" align="center">🇮🇶 <strong><span dir="ltr">Developed by Abo Hassan (Mujtaba Al-Kabbi)</span> | <span dir="ltr">Iraq</span></strong></p>
+
+</div>
