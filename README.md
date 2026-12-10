@@ -16,7 +16,7 @@
   <img src="main/readme-open.svg" width="440" alt="افتح موقع صرفي | Open SARFI" />
 </a>
 
-<p><img src="main/readme-highlights.svg" width="660" alt="V51 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
+<p><img src="main/readme-highlights.svg" width="660" alt="V52 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
 
 <p><img src="main/readme-tech.svg" width="660" alt="HTML5 · CSS3 · JavaScript · Firebase" /></p>
 
@@ -377,9 +377,11 @@ python -m http.server 8080
   <img src="main/readme-neon-release.svg" alt="الإصدار الحالي | CURRENT RELEASE" width="600" />
 </h2>
 
-<p dir="rtl" align="right"><strong><span dir="ltr">V51</span> — 10 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right"><strong><span dir="ltr">V52</span> — 10 ديسمبر 2026</strong></p>
 
-<p dir="rtl" align="right">يحدّث هذا الإصدار ثيم <span dir="ltr">SARFI Demo Gold</span> (الثيم الثاني بعد الثيم الأساسي) بهوية نيليّة وذهبية دون اللون الوردي، في الوضعين الداكن والمشرق. يشمل التحديث الشعار الجديد، وتنسيق معاينة التقارير والطباعة والحفظ بصيغة <span dir="ltr">PDF</span> بمقاس <span dir="ltr">A4</span>، وتحديث التخزين المؤقت. تبقى الثيمات الـ12 الأخرى وأيقونات التثبيت والوظائف المالية كما هي.</p>
+<p dir="rtl" align="right">يوحّد هذا الإصدار تصميم النوافذ المالية الست: إضافة حركة، نقل الأموال، زيادة الرصيد، إنقاص الرصيد، الدين لك والدين عليك، باستخدام هوية الثيم النشط على غرار واجهة الحساب. تشمل التغييرات العناوين، الحقول، المبالغ الجاهزة، الأزرار، الحدود وحالات التركيز.</p>
+<p dir="rtl" align="right">تستخدم معاينة التقارير والطباعة والحفظ بصيغة <span dir="ltr">PDF</span> درجات متناسقة ومتميزة للإيرادات والمصروفات والصافي والرصيد الحالي، مع تطبيق الألوان أيضاً على مبالغ الجداول. يدعم التصميم الثيمات الـ13 في الوضعين المشرق والداكن، مع تحديث التخزين المؤقت والمحافظة على المنطق المالي والبيانات.</p>
+<p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V51</span>:</strong> تحديث ثيم <span dir="ltr">SARFI Demo Gold</span> بالنيلي والذهبي، والشعار والتقارير والطباعة.</p>
 
 <h2 align="center">
   <img src="main/readme-neon-support.svg" alt="الدعم والتطوير | SUPPORT &amp; DEVELOPMENT" width="600" />
