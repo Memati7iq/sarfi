@@ -336,13 +336,28 @@
   <img src="main/readme-neon-deployment.svg" alt="التشغيل والنشر | RUN &amp; DEPLOY" width="500" />
 </h3>
 
-<p dir="rtl" align="right">يمكن استضافة واجهة صرفي على استضافة ملفات ثابتة تدعم <span dir="ltr">HTTPS</span>، مثل <span dir="ltr">GitHub Pages</span>. للتجربة محلياً شغّل الأمر التالي داخل مجلد المشروع (يتطلب <span dir="ltr">Python</span>):</p>
+<p dir="rtl" align="right">تخص الخطوات التالية النسخة التجريبية المستقلة المنشورة في هذا المستودع العام فقط. وهي واجهة ثابتة تعمل باستخدام <span dir="ltr">HTML, CSS &amp; JavaScript</span>، دون الحاجة إلى خادم خلفي أو تسجيل دخول أو تثبيت حزم إضافية.</p>
+
+<p dir="rtl" align="right"><strong>التشغيل المحلي</strong></p>
+
+<p dir="rtl" align="right">يمكن فتح ملف <code dir="ltr">index.html</code> في متصفح حديث. ولتجربة أكثر استقراراً للتخزين المحلي، شغّل الأمر التالي داخل مجلد المشروع بعد تثبيت <span dir="ltr">Python</span>:</p>
 
 ```bash
 python -m http.server 8080
 ```
 
-<p dir="rtl" align="right">ثم افتح <code dir="ltr">http://localhost:8080</code> في متصفحك. لا يتطلب تشغيل الواجهة عملية بناء أو تثبيت حزم <span dir="ltr">npm</span>. تحتاج المصادقة والمزامنة إلى مشروع <span dir="ltr">Firebase</span> مُعدّ بصورة صحيحة، ونطاق مصرح به وقواعد وصول مناسبة. ويتطلب تكامل <span dir="ltr">Telegram</span> إعداد الخدمة الخلفية الخاصة به؛ لا تكفي استضافة الواجهة وحدها لتشغيله. لا تنشر رموز البوت أو مفاتيح الخدمات الخلفية الخاصة في المستودع.</p>
+<p dir="rtl" align="right">ثم افتح <a href="http://localhost:8080"><span dir="ltr">http://localhost:8080</span></a> في متصفحك.</p>
+
+<p dir="rtl" align="right"><strong>النشر عبر GitHub Pages</strong></p>
+
+<ol dir="rtl">
+  <li dir="rtl" align="right">ارفع ملفات النسخة التجريبية إلى الفرع <code dir="ltr">main</code> في المستودع العام.</li>
+  <li dir="rtl" align="right">انتقل إلى إعدادات المستودع: <span dir="ltr">Settings → Pages</span>.</li>
+  <li dir="rtl" align="right">اختر <span dir="ltr">Deploy from a branch</span>، ثم الفرع <code dir="ltr">main</code> والمجلد <code dir="ltr">/ (root)</code>.</li>
+  <li dir="rtl" align="right">اضغط <span dir="ltr">Save</span>، ثم استخدم رابط العرض الذي يوفره <span dir="ltr">GitHub Pages</span>.</li>
+</ol>
+
+<p dir="rtl" align="right">تُحفظ بيانات النسخة التجريبية محلياً في المتصفح. تشغيلها ونشرها مستقلان تماماً عن الموقع الرسمي، ولا يتطلبان الوصول إلى ملفاته الخاصة أو خدماته.</p>
 
 <a id="privacy"></a>
 <h2 align="center">
