@@ -327,8 +327,6 @@
 ├── README.md
 ├── main/
 │   ├── demo-icon.svg
-│   ├── demo-official.svg
-│   ├── demo-preview.png
 │   └── ... (README assets)
 └── logos/ (README images)</code></pre>
 
