@@ -16,7 +16,7 @@
   <img src="main/readme-open.svg" width="440" alt="افتح موقع صرفي | Open SARFI" />
 </a>
 
-<p><img src="main/readme-highlights.svg" width="660" alt="V53 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
+<p><img src="main/readme-highlights.svg" width="660" alt="V54 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
 
 <p><img src="main/readme-tech.svg" width="660" alt="HTML5 · CSS3 · JavaScript · Firebase" /></p>
 
@@ -375,7 +375,11 @@ python -m http.server 8080
   <img src="main/readme-neon-release.svg" alt="الإصدار الحالي | CURRENT RELEASE" width="600" />
 </h2>
 
-<p dir="rtl" align="right"><strong><span dir="ltr">V53</span> — 13 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right"><strong><span dir="ltr">V54</span> — 13 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right">ربط حساب <span dir="ltr">Google</span> وتيليجرام من قسم «الحساب والمزامنة السحابية» في الإعدادات والنسخ الاحتياطية. يمكن ربط طريقة دخول إضافية بالحساب نفسه دون تغيير معرّفه أو بياناته. يرفض النظام ربط حسابين مستقلين أو حساب مرتبط مسبقاً بمستخدم آخر، دون دمج البيانات أو حذفها. تتبع نافذة الربط ورسائل النجاح والتعارض ألوان الثيم النشط في الوضعين المشرق والداكن لجميع الثيمات الـ13، وتدعم لغات صرفي الخمس.</p>
+<p dir="rtl" align="right">هذه الميزة تخص الموقع الرسمي بعد نشر الإصدار، ولا تُضاف إلى النسخة التجريبية المستقلة.</p>
+
+<p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V53</span> — 13 ديسمبر 2026:</strong></p>
 
 <p dir="rtl" align="right">تحسين شاشة بدء تشغيل تطبيق صرفي المثبّت من <span dir="ltr">Chrome</span> على أندرويد: تكبير محتوى الشعار الأصلي ضمن المساحة الآمنة للأيقونة، وتدرّج الخلفية إلى اللون الداكن لشاشة البدء. يعتمد الشكل النهائي على الجهاز ونظام التشغيل، وقد يتأخر تحديث أيقونة النسخة المثبتة حتى يحدّثها المتصفح. تبقى أيقونات الكمبيوتر وآيفون والموقع كما هي.</p>
 
