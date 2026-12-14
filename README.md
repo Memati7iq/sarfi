@@ -16,7 +16,7 @@
   <img src="main/readme-open.svg" width="440" alt="افتح موقع صرفي | Open SARFI" />
 </a>
 
-<p><img src="main/readme-highlights.svg" width="660" alt="V55 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
+<p><img src="main/readme-highlights.svg" width="660" alt="V56 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
 
 <p><img src="main/readme-tech.svg" width="660" alt="HTML5 · CSS3 · JavaScript · Firebase" /></p>
 
@@ -375,7 +375,10 @@ python -m http.server 8080
   <img src="main/readme-neon-release.svg" alt="الإصدار الحالي | CURRENT RELEASE" width="600" />
 </h2>
 
-<p dir="rtl" align="right"><strong><span dir="ltr">V55</span> — 13 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right"><strong><span dir="ltr">V56</span> — 14 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right">تحسين تنبيهات الاتصال: عند تعذّر تحميل زر تيليجرام يظهر خيار إعادة المحاولة والدخول بواسطة Google للحساب المرتبط مسبقاً. يستعيد إشعار انقطاع الإنترنت تصميمه الزجاجي، ويظهر أيضاً عند تعذّر الوصول إلى صرفي، مع دعم لغات الواجهة الخمس والوضعين المشرق والداكن. لا تغيير على المصادقة أو البيانات أو قواعد المزامنة.</p>
+<p dir="rtl" align="right">يخص هذا التحديث الموقع الرسمي فقط، ولا يغيّر النسخة التجريبية.</p>
+<p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V55</span> — 13 ديسمبر 2026</strong></p>
 <p dir="rtl" align="right">إدارة طرق تسجيل الدخول المرتبطة: علامة تحقق بلون الثيم لطريقة الدخول الحالية، وفك ربط الطريقة الأخرى فقط مع حماية آخر طريقة دخول. تعرض صفحة تعديل الحساب أيقونات Google وتيليجرام بحسب حالة الربط المؤكدة. نافذة «حذف الحساب أو البيانات» تتيح تصفير البيانات المالية مع إبقاء الحساب والملف الشخصي، أو حذف حساب صرفي وبياناته بعد تأكيد صريح. تدعم جميع الثيمات الـ13 في الوضعين المشرق والداكن ولغات الواجهة الخمس.</p>
 <p dir="rtl" align="right">تتطلب عمليات الفك والحذف تفعيل خادم إدارة الحسابات وحماية المزامنة من الجلسات القديمة. لا تتاح العمليات في الإنتاج قبل إتمام ترقية الخادم وقواعد حماية البيانات واختبارها. لا يعني حذف حساب صرفي حذف حساب Google أو Telegram نفسه أو النسخ الاحتياطية المصدّرة.</p>
 <p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V54</span> — 13 ديسمبر 2026</strong></p>
