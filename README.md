@@ -16,7 +16,7 @@
   <img src="main/readme-open.svg" width="440" alt="افتح موقع صرفي | Open SARFI" />
 </a>
 
-<p><img src="main/readme-highlights.svg" width="660" alt="V56 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
+<p><img src="main/readme-highlights.svg" width="660" alt="V57 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
 
 <p><img src="main/readme-tech.svg" width="660" alt="HTML5 · CSS3 · JavaScript · Firebase" /></p>
 
@@ -128,13 +128,13 @@
 <ul dir="rtl">
   <li dir="rtl" align="right">الوضع المشرق والمظلم.</li>
   <li dir="rtl" align="right">ثلاثة أنماط للمظهر: شفاف، ضبابي ومصمت.</li>
-  <li dir="rtl" align="right">13 ثيماً لونياً للاختيار بينها، ومنها ثيم <span dir="ltr">SARFI Demo Gold</span> بالنيلي والذهبي.</li>
+  <li dir="rtl" align="right">13 ثيماً لونياً للاختيار بينها، ومنها ثيم <span dir="ltr">Premium</span> بالنيلي والذهبي.</li>
 </ul>
 
 <div align="center">
 
 <img src="logos/sarfi-logo-signature.png" width="65" alt="Signature" />
-<img src="logos/sarfi-logo-demo.png" width="65" alt="SARFI Demo Gold" />
+<img src="logos/sarfi-logo-premium.png" width="65" alt="Premium" />
 <img src="logos/sarfi-logo-neon.png" width="65" alt="Neon" />
 <img src="logos/sarfi-logo-amber.png" width="65" alt="Amber" />
 <img src="logos/sarfi-logo-sunset.png" width="65" alt="Sunset" />
@@ -148,7 +148,7 @@
   <tbody>
   <tr>
     <td dir="rtl" align="right"><span dir="ltr">SARFI Signature</span></td>
-    <td dir="rtl" align="right"><span dir="ltr">SARFI Demo Gold</span></td>
+    <td dir="rtl" align="right"><span dir="ltr">Premium</span></td>
   </tr>
   <tr>
     <td dir="rtl" align="right"><span dir="ltr">Red</span></td>
@@ -375,7 +375,9 @@ python -m http.server 8080
   <img src="main/readme-neon-release.svg" alt="الإصدار الحالي | CURRENT RELEASE" width="600" />
 </h2>
 
-<p dir="rtl" align="right"><strong><span dir="ltr">V56</span> — 14 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right"><strong><span dir="ltr">V57</span> — 14 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right">تحديث ثيم <span dir="ltr">Premium</span> بالنيلي والذهبي: تحسين وضوح لوحة إجمالي رصيد المحافظ وبطاقات الدخل والمصروفات والصافي في الوضع المشرق، وتباين النص والأيقونات والقائمة الجانبية، وتحديث اسم الثيم وشعاره في الواجهة والتقارير والتوثيق. تبقى اختيارات الثيم المحفوظة والبيانات والمصادقة دون تغيير.</p>
+<p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V56</span> — 14 ديسمبر 2026</strong></p>
 <p dir="rtl" align="right">تحسين تنبيهات الاتصال: عند تعذّر تحميل زر تيليجرام يظهر خيار إعادة المحاولة والدخول بواسطة Google للحساب المرتبط مسبقاً. يستعيد إشعار انقطاع الإنترنت تصميمه الزجاجي، ويظهر أيضاً عند تعذّر الوصول إلى صرفي، مع دعم لغات الواجهة الخمس والوضعين المشرق والداكن. لا تغيير على المصادقة أو البيانات أو قواعد المزامنة.</p>
 <p dir="rtl" align="right">يخص هذا التحديث الموقع الرسمي فقط، ولا يغيّر النسخة التجريبية.</p>
 <p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V55</span> — 13 ديسمبر 2026</strong></p>
@@ -393,7 +395,7 @@ python -m http.server 8080
 
 <p dir="rtl" align="right">يوحّد هذا الإصدار تصميم النوافذ المالية الست: إضافة حركة، نقل الأموال، زيادة الرصيد، إنقاص الرصيد، الدين لك والدين عليك، باستخدام هوية الثيم النشط على غرار واجهة الحساب. تشمل التغييرات العناوين، الحقول، المبالغ الجاهزة، الأزرار، الحدود وحالات التركيز.</p>
 <p dir="rtl" align="right">تستخدم معاينة التقارير والطباعة والحفظ بصيغة <span dir="ltr">PDF</span> درجات متناسقة ومتميزة للإيرادات والمصروفات والصافي والرصيد الحالي، مع تطبيق الألوان أيضاً على مبالغ الجداول. يدعم التصميم الثيمات الـ13 في الوضعين المشرق والداكن، مع تحديث التخزين المؤقت والمحافظة على المنطق المالي والبيانات.</p>
-<p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V51</span>:</strong> تحديث ثيم <span dir="ltr">SARFI Demo Gold</span> بالنيلي والذهبي، والشعار والتقارير والطباعة.</p>
+<p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V51</span>:</strong> تحديث ثيم <span dir="ltr">Premium</span> بالنيلي والذهبي، والشعار والتقارير والطباعة.</p>
 
 <h2 align="center">
   <img src="main/readme-neon-support.svg" alt="الدعم والتطوير | SUPPORT &amp; DEVELOPMENT" width="600" />
