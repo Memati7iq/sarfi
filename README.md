@@ -16,7 +16,7 @@
   <img src="main/readme-open.svg" width="440" alt="افتح موقع صرفي | Open SARFI" />
 </a>
 
-<p><img src="main/readme-highlights.svg" width="660" alt="V57 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
+<p><img src="main/readme-highlights.svg" width="660" alt="V58 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
 
 <p><img src="main/readme-tech.svg" width="660" alt="HTML5 · CSS3 · JavaScript · Firebase" /></p>
 
@@ -375,7 +375,9 @@ python -m http.server 8080
   <img src="main/readme-neon-release.svg" alt="الإصدار الحالي | CURRENT RELEASE" width="600" />
 </h2>
 
-<p dir="rtl" align="right"><strong><span dir="ltr">V57</span> — 14 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right"><strong><span dir="ltr">V58</span> — 15 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right">آلة حاسبة داخل نوافذ نقل الأموال وإضافة الحركات وزيادة الرصيد وإنقاصه والديون، مع عرض رصيد المحفظة الحالي واختيار الرصيد كاملاً أو نصفه بحسب العملة. لا تحفظ الحاسبة أي حركة قبل التأكيد. تدعم الديون الجديدة العملة المحددة من المحفظة المرجعية دون تغيير رصيدها؛ وتعرض المجاميع حسب العملة. تحسين موضع وحجم رموز طرق الدخول المرتبطة في تعديل الحساب لكل الثيمات، وتدرجات ذهبية كريمية في Premium المشرق، وتحسين أيقونات تثبيت أندرويد باستخدام الرسم الأصلي المفرّغ ومساحة آمنة بلا دائرة بنفسجية مرسومة. شكل بدء التشغيل النهائي يخضع للمتصفح ونظام التشغيل.</p>
+<p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V57</span> — 14 ديسمبر 2026</strong></p>
 <p dir="rtl" align="right">تحديث ثيم <span dir="ltr">Premium</span> بالنيلي والذهبي: تحسين وضوح لوحة إجمالي رصيد المحافظ وبطاقات الدخل والمصروفات والصافي في الوضع المشرق، وتباين النص والأيقونات والقائمة الجانبية، وتحديث اسم الثيم وشعاره في الواجهة والتقارير والتوثيق. تبقى اختيارات الثيم المحفوظة والبيانات والمصادقة دون تغيير.</p>
 <p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V56</span> — 14 ديسمبر 2026</strong></p>
 <p dir="rtl" align="right">تحسين تنبيهات الاتصال: عند تعذّر تحميل زر تيليجرام يظهر خيار إعادة المحاولة والدخول بواسطة Google للحساب المرتبط مسبقاً. يستعيد إشعار انقطاع الإنترنت تصميمه الزجاجي، ويظهر أيضاً عند تعذّر الوصول إلى صرفي، مع دعم لغات الواجهة الخمس والوضعين المشرق والداكن. لا تغيير على المصادقة أو البيانات أو قواعد المزامنة.</p>
