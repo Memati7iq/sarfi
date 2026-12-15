@@ -16,7 +16,7 @@
   <img src="main/readme-open.svg" width="440" alt="افتح موقع صرفي | Open SARFI" />
 </a>
 
-<p><img src="main/readme-highlights.svg" width="660" alt="V58 · PWA · 5 languages · 13 themes · Offline capable · Made in Iraq" /></p>
+<p><img src="main/readme-highlights.svg" width="660" alt="V59 · PWA · 5 languages · 14 themes · Offline capable · Made in Iraq" /></p>
 
 <p><img src="main/readme-tech.svg" width="660" alt="HTML5 · CSS3 · JavaScript · Firebase" /></p>
 
@@ -132,7 +132,7 @@
 <ul dir="rtl">
   <li dir="rtl" align="right">الوضع المشرق والمظلم.</li>
   <li dir="rtl" align="right">ثلاثة أنماط للمظهر: شفاف، ضبابي ومصمت.</li>
-  <li dir="rtl" align="right">13 ثيماً لونياً للاختيار بينها، ومنها ثيم <span dir="ltr">Premium</span> بالنيلي والذهبي.</li>
+  <li dir="rtl" align="right">14 ثيماً لونياً للاختيار بينها، ومنها ثيم <span dir="ltr">Premium</span> بالنيلي والذهبي، وثيم <span dir="ltr">Mocha</span> بالبني والكريمي.</li>
 </ul>
 
 <div align="center">
@@ -144,6 +144,7 @@
 <img src="logos/sarfi-logo-sunset.png" width="65" alt="Sunset" />
 <img src="logos/sarfi-logo-titanium.png" width="65" alt="Titanium" />
 <img src="logos/sarfi-logo-turquoise.png" width="65" alt="Turquoise" />
+<img src="main/sarfi-logo-mocha.png" width="65" alt="Mocha" />
 
 </div>
 
@@ -176,7 +177,7 @@
   </tr>
   <tr>
     <td dir="rtl" align="right"><span dir="ltr">Diamond</span></td>
-    <td dir="rtl" align="right"><span dir="ltr">—</span></td>
+    <td dir="rtl" align="right"><span dir="ltr">Mocha</span></td>
   </tr>
   </tbody>
 </table>
@@ -379,7 +380,16 @@ python -m http.server 8080
   <img src="main/readme-neon-release.svg" alt="الإصدار الحالي | CURRENT RELEASE" width="600" />
 </h2>
 
-<p dir="rtl" align="right"><strong><span dir="ltr">V58</span> — 15 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right"><strong><span dir="ltr">V59</span> — 15 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right">إضافة ثيم <span dir="ltr">Mocha</span> (الموكا القهوي)، ليصبح عدد الثيمات 14، بهوية بنية دافئة ودرجات بيج وكريمية.</p>
+<ul dir="rtl">
+  <li dir="rtl" align="right">دعم الوضع المشرق والداكن وتأثيرات النوافذ الشفافة والضبابية والمصمتة، مع ألوان متناسقة للبطاقات والقوائم والحقول والنوافذ المالية.</li>
+  <li dir="rtl" align="right">شعار موكا مطابق لهوية صرفي، وخيار الثيم في شاشة الدخول والوصول السريع مع دعم لغات الواجهة الخمس وحفظ الاختيار.</li>
+  <li dir="rtl" align="right">تطبيق ألوان الموكا على معاينة التقرير والطباعة والحفظ بصيغة <span dir="ltr">PDF</span>، مع تحديث التخزين المؤقت للعمل دون إنترنت.</li>
+  <li dir="rtl" align="right">المحافظة على الثيمات السابقة وتحسينات الحاسبة وبطاقة المبلغ وشارة التقرير في V58، دون تغيير البيانات أو منطق المصادقة والمزامنة.</li>
+</ul>
+<p dir="rtl" align="right">يصف هذا الإصدار الموقع الرسمي بعد نشره، ولا يغيّر النسخة التجريبية المستقلة.</p>
+<p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V58</span> — 15 ديسمبر 2026</strong></p>
 <p dir="rtl" align="right">آلة حاسبة داخل نوافذ نقل الأموال وإضافة الحركات وزيادة الرصيد وإنقاصه والديون، مع عرض رصيد المحفظة الحالي واختيار الرصيد كاملاً أو نصفه بحسب العملة. لا تحفظ الحاسبة أي حركة قبل التأكيد. تدعم الديون الجديدة العملة المحددة من المحفظة المرجعية دون تغيير رصيدها؛ وتعرض المجاميع حسب العملة. تحسين موضع وحجم رموز طرق الدخول المرتبطة في تعديل الحساب لكل الثيمات، وتدرجات ذهبية كريمية في Premium المشرق، وتحسين أيقونات تثبيت أندرويد باستخدام الرسم الأصلي المفرّغ ومساحة آمنة بلا دائرة بنفسجية مرسومة. شكل بدء التشغيل النهائي يخضع للمتصفح ونظام التشغيل.</p>
 <p dir="rtl" align="right"><strong>التحسينات الأخيرة ضمن <span dir="ltr">V58</span>:</strong></p>
 <ul dir="rtl">
@@ -387,7 +397,7 @@ python -m http.server 8080
   <li dir="rtl" align="right">ضبط موضع شارة الثيم في أعلى معاينة التقرير، وتحسين حجم النص والتفافه عبر الثيمات وعلى الشاشات الصغيرة.</li>
   <li dir="rtl" align="right">عرض الناتج الرقمي للحاسبة مباشرةً دون رمز العملة أثناء الحساب، مثل <span dir="ltr">25 × 2 = 50</span>، ثم تعبئة حقل المبلغ وفق العملة المعتمدة عند اختيار «احسب واستخدم»، دون حفظ تلقائي.</li>
 </ul>
-<p dir="rtl" align="right">تخص هذه التحسينات أحدث حزمة للموقع الرسمي عند نشرها، ولا تغيّر وظائف النسخة التجريبية المستقلة أو تعليمات تشغيلها. يبقى رقم الإصدار <span dir="ltr">V58</span>.</p>
+<p dir="rtl" align="right">تخص هذه التحسينات الإصدار <span dir="ltr">V58</span> السابق من الموقع الرسمي، ولا تغيّر وظائف النسخة التجريبية المستقلة أو تعليمات تشغيلها.</p>
 <p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V57</span> — 14 ديسمبر 2026</strong></p>
 <p dir="rtl" align="right">تحديث ثيم <span dir="ltr">Premium</span> بالنيلي والذهبي: تحسين وضوح لوحة إجمالي رصيد المحافظ وبطاقات الدخل والمصروفات والصافي في الوضع المشرق، وتباين النص والأيقونات والقائمة الجانبية، وتحديث اسم الثيم وشعاره في الواجهة والتقارير والتوثيق. تبقى اختيارات الثيم المحفوظة والبيانات والمصادقة دون تغيير.</p>
 <p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V56</span> — 14 ديسمبر 2026</strong></p>
