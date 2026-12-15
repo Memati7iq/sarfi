@@ -16,7 +16,7 @@
   <img src="main/readme-open.svg" width="440" alt="افتح موقع صرفي | Open SARFI" />
 </a>
 
-<p><img src="main/readme-highlights.svg" width="660" alt="V59 · PWA · 5 languages · 14 themes · Offline capable · Made in Iraq" /></p>
+<p><img src="main/readme-highlights.svg" width="660" alt="V60 · PWA · 5 languages · 14 themes · Offline capable · Made in Iraq" /></p>
 
 <p><img src="main/readme-tech.svg" width="660" alt="HTML5 · CSS3 · JavaScript · Firebase" /></p>
 
@@ -380,7 +380,16 @@ python -m http.server 8080
   <img src="main/readme-neon-release.svg" alt="الإصدار الحالي | CURRENT RELEASE" width="600" />
 </h2>
 
-<p dir="rtl" align="right"><strong><span dir="ltr">V59</span> — 15 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right"><strong><span dir="ltr">V60</span> — 15 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right">تحسين القائمة الجانبية على الكمبيوتر بتصميم قابل للطي والتوسيع، مع المحافظة على هوية صرفي.</p>
+<ul dir="rtl">
+  <li dir="rtl" align="right">نقل زر طي القائمة وتوسيعها إلى داخل القائمة الجانبية بدلاً من شريط الأدوات العلوي.</li>
+  <li dir="rtl" align="right">عند التوسيع تظهر الأيقونات وأسماء الأقسام والشعار؛ وعند الطي تبقى الأيقونات والشعار وزر التوسيع في شريط نحيف لتوفير مساحة أكبر للمحتوى.</li>
+  <li dir="rtl" align="right">حفظ حالة القائمة محلياً، ودعم اتجاهي RTL وLTR، وإبقاء تنقل الهاتف دون تغيير.</li>
+  <li dir="rtl" align="right">المحافظة على الثيمات الأربعة عشر، وشعار Premium الشفاف بالنيلي والذهبي، وأيقونة المحفظة الموحدة في غلاف التقارير، مع تحديث التخزين المؤقت.</li>
+</ul>
+<p dir="rtl" align="right">يصف هذا الإصدار الموقع الرسمي بعد نشره، ولا يغيّر النسخة التجريبية المستقلة.</p>
+<p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V59</span> — 15 ديسمبر 2026</strong></p>
 <p dir="rtl" align="right">إضافة ثيم <span dir="ltr">Mocha</span> (الموكا القهوي)، ليصبح عدد الثيمات 14، بهوية بنية دافئة ودرجات بيج وكريمية.</p>
 <ul dir="rtl">
   <li dir="rtl" align="right">دعم الوضع المشرق والداكن وتأثيرات النوافذ الشفافة والضبابية والمصمتة، مع ألوان متناسقة للبطاقات والقوائم والحقول والنوافذ المالية.</li>
