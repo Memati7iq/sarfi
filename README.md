@@ -16,7 +16,7 @@
   <img src="main/readme-open.svg" width="440" alt="افتح موقع صرفي | Open SARFI" />
 </a>
 
-<p><img src="main/readme-highlights.svg" width="660" alt="V60 · PWA · 5 languages · 14 themes · Offline capable · Made in Iraq" /></p>
+<p><img src="main/readme-highlights.svg" width="660" alt="v1.0.0 · PWA · 5 languages · 14 themes · Offline capable · Made in Iraq" /></p>
 
 <p><img src="main/readme-tech.svg" width="660" alt="HTML5 · CSS3 · JavaScript · Firebase" /></p>
 
@@ -380,7 +380,18 @@ python -m http.server 8080
   <img src="main/readme-neon-release.svg" alt="الإصدار الحالي | CURRENT RELEASE" width="600" />
 </h2>
 
-<p dir="rtl" align="right"><strong><span dir="ltr">V60</span> — 15 ديسمبر 2026</strong></p>
+<p dir="rtl" align="right"><strong><span dir="ltr">v1.0.0</span> — 29 ديسمبر 2026</strong></p>
+<p align="center"><img src="main/readme-release-v1.0.0.svg" width="660" alt="SARFI v1.0.0 — جديد الإصدار الحالي" /></p>
+<p dir="rtl" align="right"><strong>تحديثات الموقع الرسمي ضمن <span dir="ltr">v1.0.0</span>:</strong></p>
+<ul dir="rtl">
+  <li dir="rtl" align="right">تقويم منبثق جديد بألوان الثيم لخانات التاريخ الخمس: نقل الأموال، والحركة، واستحقاق الدين، والعملية المتكررة، والموعد المستهدف في الملاحظات؛ بأسماء أيام كاملة وتاريخ رقمي.</li>
+  <li dir="rtl" align="right">تظهر الخانة الجديدة بعبارة «إضافة تاريخ». وعند تركها فارغة يُسجَّل تاريخ اليوم في نقل الأموال والحركة الجديدة والعملية المتكررة، ويبقى الدين والملاحظة دون تاريخ.</li>
+  <li dir="rtl" align="right">توحيد تصميم نوافذ خيارات المحفظة وإضافتها وتعديلها مع نافذة نقل الأموال في الوضعين الفاتح والداكن.</li>
+  <li dir="rtl" align="right">خلفية وشريط سفلي بلون الثيم، وتحديد أوضح للقسم النشط، في ثيمات الأحمر والأزرق والأخضر والبنفسجي والذهبي.</li>
+  <li dir="rtl" align="right">تعميم اللمعة المتحركة على بطاقة إجمالي رصيد المحافظ ليشمل الثيمات الأربعة عشر.</li>
+</ul>
+<p dir="rtl" align="right">هذه التحديثات تخص الموقع الرسمي، ولا تغيّر النسخة التجريبية المستقلة.</p>
+<p dir="rtl" align="right"><strong>الإصدار السابق <span dir="ltr">V60</span> — 15 ديسمبر 2026</strong></p>
 <p dir="rtl" align="right">تحسين القائمة الجانبية على الكمبيوتر بتصميم قابل للطي والتوسيع، مع المحافظة على هوية صرفي.</p>
 <ul dir="rtl">
   <li dir="rtl" align="right">نقل زر طي القائمة وتوسيعها إلى داخل القائمة الجانبية بدلاً من شريط الأدوات العلوي.</li>
