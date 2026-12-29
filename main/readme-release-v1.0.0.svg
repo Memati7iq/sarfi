@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="718" height="376" viewBox="0 0 718 376" role="img" aria-labelledby="t">
+<title id="t">SARFI v1.0.0 — تقويم منبثق بألوان الثيم لكل خانات التاريخ · تصميم موحّد لنوافذ المحفظة مع نقل الأموال · خلفية وشريط سفلي بلون الثيم لخمسة ثيمات · لمعة متحركة على بطاقة الرصيد بكل الثيمات</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#21122D"/><stop offset=".55" stop-color="#120F20"/><stop offset="1" stop-color="#24152F"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#F8D58B"/><stop offset=".48" stop-color="#9756C7"/><stop offset="1" stop-color="#FF71B6"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#FDE5A1"/><stop offset="1" stop-color="#E6A94E"/></linearGradient>
+</defs>
+<g font-family="Tahoma, Arial, sans-serif" text-anchor="middle">
+ <rect x="2" y="2" width="714" height="372" rx="20" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.5"/>
+ <text x="359" y="52" font-size="34" font-weight="700" fill="url(#gold)">v1.0.0</text>
+ <text x="359" y="86" font-size="17" fill="#E6DFEF" direction="rtl">جديد الإصدار الحالي</text>
+ <rect x="24" y="112" width="670" height="50" rx="13" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.2"/>
+ <circle cx="668" cy="137" r="6" fill="url(#gold)"/>
+ <text x="359" y="143" font-size="19" font-weight="700" fill="#E6DFEF" direction="rtl">تقويم منبثق بألوان الثيم لكل خانات التاريخ</text>
+ <rect x="24" y="174" width="670" height="50" rx="13" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.2"/>
+ <circle cx="668" cy="199" r="6" fill="url(#gold)"/>
+ <text x="359" y="205" font-size="19" font-weight="700" fill="#E6DFEF" direction="rtl">تصميم موحّد لنوافذ المحفظة مع نقل الأموال</text>
+ <rect x="24" y="236" width="670" height="50" rx="13" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.2"/>
+ <circle cx="668" cy="261" r="6" fill="url(#gold)"/>
+ <text x="359" y="267" font-size="19" font-weight="700" fill="#E6DFEF" direction="rtl">خلفية وشريط سفلي بلون الثيم لخمسة ثيمات</text>
+ <rect x="24" y="298" width="670" height="50" rx="13" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.2"/>
+ <circle cx="668" cy="323" r="6" fill="url(#gold)"/>
+ <text x="359" y="329" font-size="19" font-weight="700" fill="#E6DFEF" direction="rtl">لمعة متحركة على بطاقة الرصيد بكل الثيمات</text>
+</g></svg>
